@@ -1,0 +1,16 @@
+[package]
+name = "wind"
+version = "0.1.0"
+edition = "2024"
+description = "Fuzzy search through zellij sessions and attach"
+license = "MIT"
+repository = "https://github.com/piotrostr/wind"
+keywords = ["zellij", "fuzzy", "terminal", "cli"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+skim = "0.10"
+
+[profile.release]
+lto = true
+strip = true
